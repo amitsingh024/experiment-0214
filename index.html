@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For My Valentine ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="heart">❤️</div>
+
+    <p class="intro">
+      Every day with you feels like a miracle.<br>
+      In a world full of logic and rules,<br>
+      <span>loving you has always been my favorite truth.</span>
+    </p>
+
+    <h1>
+      Will you be my Valentine<br>
+      today, tomorrow, and forever? 💖
+    </h1>
+
+    <div class="buttons">
+      <button id="yesBtn">YES 😍</button>
+      <button id="noBtn">NO 🙃</button>
+    </div>
+  </div>
+
+  <!-- Celebration -->
+  <div id="celebration" class="celebration hidden">
+    <h1>YAYYYYY!!! 🎉💖</h1>
+    <p>I choose you. Always.</p>
+    <img src="https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif" />
+  </div>
+
+  <!-- Music (starts only after YES) -->
+  <audio id="bgMusic" loop>
+    <source src="soft-romantic-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
